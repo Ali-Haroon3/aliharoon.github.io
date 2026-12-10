@@ -20,7 +20,9 @@ in the `Ali-Haroon3/Ali-Moin-Haroon` repo under `fortnite/`; keep the two in syn
 
 `Ali_Haroon_Resume.pdf` and `resume.html` (a meta-refresh to the PDF) live at the repo
 root; the Résumé Ridge POI links to the PDF. `me.jpg` is Ali's headshot used on the
-About panel. `favicon.svg` is the A-monogram logo.
+About panel. `favicon.svg` (plus `favicon-32.png` and `apple-touch-icon.png`) is the
+browser-tab icon: an ink "A" on a CTA-yellow tile with angled corners and a hard ink
+offset shadow. The in-page `#logo-ah` logo stays the purple tile.
 
 ## The previous ("classic") site
 
@@ -39,7 +41,7 @@ unless Ali asks.
   `#318218` sampled from the map; standard Fortnite rarity colors; CTA yellow; storm purple.
 - Copy is short, first-person, and plain — no winking meta-jokes.
 - Logo is a single bold "A" with a cut triangle counter on a purple app-icon tile
-  (`#logo-ah` symbol + `favicon.svg`).
+  (`#logo-ah` symbol). The favicon uses the same "A" on a yellow tile.
 
 ## Local preview
 
